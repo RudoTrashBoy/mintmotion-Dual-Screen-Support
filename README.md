@@ -50,7 +50,8 @@ the panels and every window. It never takes mouse clicks or keyboard input.
 
 ## Install
 
-See the releases tab to download the deb;
+See the releases tab to download the latest package.
+
 From the `.deb` package:
 
 ```bash
