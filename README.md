@@ -251,8 +251,12 @@ The interface texts are in `po/`. To add a language, see
 [Translations](docs/DEVELOPERS.md#translations). The French and Chinese
 translations were made without a native speaker's review; corrections are welcome.
 
-## Author and license
+## Official Author and license
 
 José Antonio Ramos Miralles, **“Sombra”** — <hola@joseantonioramos.es>
 
 GPL-3.0-or-later. See `LICENSE`.
+
+## Unofficial patch Author
+
+RudoTrashBoy
