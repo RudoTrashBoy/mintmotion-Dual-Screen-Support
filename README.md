@@ -1,4 +1,4 @@
-# MintMotion
+# MintMotion (Unofficial Dual Screen Support)
 
 **Video wallpaper for Linux Mint and LMDE (Cinnamon and Xfce).** *by Sombra*
 
