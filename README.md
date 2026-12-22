@@ -88,6 +88,7 @@ with tips for choosing the video (resolution, format, seamless loops…).
 
 | Option | What it does |
 |---|---|
+| **Added** Show video... | Select the screen / All screens  |
 | Screen fit | **Fill** (crops the excess), **Fit** (black bars) or **Stretch**. |
 | Scaling quality | **High** (recommended), **Maximum** or **Saver**. |
 | Pause when the desktop is fully covered | On by default. |
