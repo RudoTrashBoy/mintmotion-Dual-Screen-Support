@@ -1,6 +1,6 @@
 # MintMotion (Unofficial Dual Screen Support)
 
-**Video wallpaper for Linux Mint and LMDE (Cinnamon and Xfce).** *by Sombra*
+**Video wallpaper for Linux Mint and LMDE (Cinnamon and Xfce).** Main *by Sombra* dual screen added *by Rudo*
 
 [Versión en español](README.es.md) · [Developer guide](docs/DEVELOPERS.md) · [▶ Video](https://youtu.be/W-0gZbKyELo)
 
